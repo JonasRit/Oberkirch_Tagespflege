@@ -5,12 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="./js/index.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+        --color-rot: #db2234;
+        --color-rot-dunkel: #db2234;
+        --color-blau: #07546e;
+        --color-blau-dunkel: #054257;
+    }
+    </style>
+
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>Document</title>
+    <title>SSt StElisabeth gGmbH</title>
 </head>
-<body>
-    <header>
+<body class="bg-white antialiased">
+    <header class="border-b border-gray-100 sticky top-0 bg-white z-50">
         <nav class="flex items-center justify-between px-12 h-16">
             <a href="#" class="h-full">
                 <img src="./img/SSt StElisabeth gGmbH.png" class="h-full" alt="Logo">
@@ -18,10 +28,10 @@
 
             <div id="dropdown-menu" class=" absolute -top-full left-0 w-full flex flex-col gap-6 items-center py-2 text-lg lg:static lg:flex-row lg:justify-between">
                 <ul class="flex flex-col gap-4 items-center py-2 text-lg lg:flex-row lg:gap-6 lg:ml-auto">
-                    <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors"><a href="#" class="hover:text-[#db2234]">Startseite</a></li>
-                    <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors"><a href="#" class="hover:text-[#db2234]">Angebot</a></li>
-                    <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors"><a href="#" class="hover:text-[#db2234]">Über uns</a></li>
-                    <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors"><a href="#" class="hover:text-[#db2234]">Kontakt</a></li>
+                    <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors"><a href="#" class="hover:text-rot">Startseite</a></li>
+                    <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors"><a href="#" class="hover:text-rot">Angebot</a></li>
+                    <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors"><a href="#" class="hover:text-rot">Über uns</a></li>
+                    <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors"><a href="#" class="hover:text-rot">Kontakt</a></li>
                 </ul>
                 
             </div>
@@ -30,6 +40,481 @@
             </div>
         </nav>
     </header>
+
+
+
+    <section class="max-w-6xl mx-auto px-6 pt-20 pb-16">
+    <!-- pt-20 = 5rem Abstand oben | pb-16 = 4rem unten -->
+
+    <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-4">
+      <!-- text-xs = 0.75rem | tracking-widest = max. Buchstabenabstand | uppercase = Großbuchstaben -->
+      Tagespflege für Senioren
+    </p>
+
+    <h1 class="font-display text-5xl md:text-6xl text-gray-900 leading-tight max-w-3xl mb-6">
+      <!-- font-display = Playfair Display | text-5xl = 3rem, ab md: 3.75rem -->
+      <!-- leading-tight = enger Zeilenabstand für Display-Text -->
+      Tagsüber umsorgt —<br>
+      <span class="text-brand">abends wieder Zuhause.</span>
+    </h1>
+
+    <p class="text-lg text-gray-500 max-w-xl leading-relaxed mb-10">
+      <!-- text-lg = 1.125rem | leading-relaxed = entspannter Zeilenabstand für Fließtext -->
+      Pflege, die passt. Zwei Tagespflegen in Appenweier und Oberkirch —
+      mit individueller Betreuung, gutem Essen und echter Gemeinschaft.
+    </p>
+
+    <div class="flex flex-wrap gap-4">
+      <!-- flex-wrap = Buttons brechen auf mehrere Zeilen wenn kein Platz | gap-4 = 1rem -->
+      <a href="#kontakt" class="bg-brand text-white text-sm font-semibold px-6 py-3 rounded hover:bg-red-800 transition-colors">
+        <!-- bg-brand = roter Hintergrund | rounded = leichte Ecken (kein rounded-full) -->
+        <!-- hover:bg-red-800 = dunkler beim Hover | transition-colors = sanfter Farbübergang -->
+        Kostenfreien Schnuppertag buchen
+      </a>
+      <a href="#angebot" class="border border-gray-300 text-gray-700 text-sm font-semibold px-6 py-3 rounded hover:border-brand hover:text-brand transition-colors">
+        Unser Angebot ansehen
+      </a>
+    </div>
+  </section>
+
+  <section id="angebot" class="bg-blau py-20 px-6">
+    <!-- bg-blau = unser Blau #07546e -->
+
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-display text-3xl md:text-4xl text-white text-center mb-2">
+        Was Sie täglich bei uns erwartet
+      </h2>
+      <p class="text-center text-white/80 italic text-sm mb-12">
+        Pflege, die passt — für jeden Tag
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- grid = CSS Grid | grid-cols-1 = 1 Spalte mobil, md:grid-cols-3 = 3 Spalten ab 768px -->
+
+        <!-- Kachel 1 -->
+        <div class="bg-blau-dunkel rounded-lg p-8 card-hover">
+          <!-- bg-blau-dunkel = dunklerer Blau  | rounded-lg = 0.5rem Eckenradius | p-8 = 2rem Innenabstand -->
+          <h3 class="text-white font-semibold text-lg mb-4 pb-4 border-b border-white/20">
+            <!-- border-white/20 = weiße Linie mit 20% Deckkraft -->
+            Abhol- &amp; Bringdienst
+          </h3>
+          <p class="text-white/80 text-sm leading-relaxed">
+            <!-- text-white/80 = Weiß mit 80% Deckkraft für etwas weniger Kontrast beim Fließtext -->
+            Wir holen Sie morgens von zu Hause ab und bringen Sie
+            abends wieder heim — auch Rollstuhltransporte sind möglich.
+          </p>
+        </div>
+
+        <!-- Kachel 2 -->
+        <div class="bg-blau-dunkel rounded-lg p-8 card-hover">
+          <h3 class="text-white font-semibold text-lg mb-4 pb-4 border-b border-white/20">
+            Tagesstruktur &amp; Gemeinschaft
+          </h3>
+          <p class="text-white/80 text-sm leading-relaxed">
+            Frühstück, Mittagessen und Nachmittagskaffee gemeinsam.
+            Singkreis, Spielrunden, kreatives Gestalten, kulturelle
+            und kirchliche Angebote — abwechslungsreich und sinnstiftend.
+          </p>
+        </div>
+
+        <!-- Kachel 3 -->
+        <div class="bg-blau-dunkel rounded-lg p-8 card-hover">
+          <h3 class="text-white font-semibold text-lg mb-4 pb-4 border-b border-white/20">
+            Entlastung für Angehörige
+          </h3>
+          <p class="text-white/80 text-sm leading-relaxed">
+            Unser Angebot gibt pflegenden Familien verlässliche
+            Entlastung und neue Freiräume — ohne schlechtes Gewissen.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="max-w-6xl mx-auto px-6 py-20">
+
+    <!-- Block 1: Beschäftigungsangebote -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start mb-20">
+      <!-- gap-16 = 4rem Abstand zwischen den Spalten | items-start = oben ausrichten -->
+
+      <div>
+        <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-3">
+          Ihr Alltag bei uns
+        </p>
+        <h2 class="font-display text-3xl text-gray-900 leading-snug mb-6">
+          <!-- leading-snug = leicht engerer Zeilenabstand als Standard -->
+          Jeder Tag bekommt einen besonderen Sinn.
+        </h2>
+        <div class="space-y-4 text-gray-600 leading-relaxed">
+          <!-- space-y-4 = 1rem vertikaler Abstand zwischen Kinder-Elementen -->
+          <p>
+            In unseren Tagespflegen erwartet Sie ein abwechslungsreicher Tagesablauf,
+            der auf die Fähigkeiten, Bedürfnisse und Biografie jedes einzelnen
+            Gastes abgestimmt ist.
+          </p>
+          <p>
+            Unsere Beschäftigungsangebote umfassen Zeitungs- und Spielrunden,
+            Singkreis, jahreszeitbezogenes kreatives Gestalten, gemeinsames Backen
+            sowie kulturelle und kirchliche seelsorgerische Angebote.
+          </p>
+          <p>
+            Durch die Nutzung der Tagespflege können soziale Kontakte gepflegt werden.
+            Unsere großzügig konzipierten Räumlichkeiten bieten dabei auch genügend
+            Rückzugsmöglichkeiten.
+          </p>
+        </div>
+      </div>
+
+      <div class="border-accent">
+        <!-- border-accent = unsere eigene Klasse: 3px rote Linie links -->
+        <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-4">
+          Das sagen unsere Gäste
+        </p>
+        <blockquote class="text-2xl font-display text-gray-800 leading-snug mb-6">
+          <!-- blockquote = semantisch korrektes Zitat-Element -->
+          „Ich bin gerne in der Tagespflege. An manchen Tagen fühle ich mich in
+          meine Jugend zurück versetzt!"
+        </blockquote>
+        <p class="text-sm text-gray-400 italic">
+          <!-- text-gray-400 = helles Grau für Quellenangabe -->
+          Herr M. aus Appenweier, Gast unserer Tagespflege
+        </p>
+
+        <div class="mt-10 bg-gray-50 rounded-lg p-6">
+          <!-- bg-gray-50 = sehr helles Grau | mt-10 = 2.5rem Abstand oben -->
+          <p class="text-sm font-semibold text-gray-700 mb-3">Unser Leitgedanke:</p>
+          <p class="text-brand font-display text-xl">
+            „Tagsüber umsorgt — abends wieder Zuhause."
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trennlinie -->
+    <hr class="border-gray-100 mb-20">
+    <!-- hr = horizontale Linie | border-gray-100 = sehr helle Linie -->
+
+    <!-- Block 2: Verpflegung -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+
+      <div class="border-accent">
+        <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-4">
+          Verpflegung
+        </p>
+        <h2 class="font-display text-3xl text-gray-900 leading-snug mb-6">
+          Gemeinsam essen — das tut gut.
+        </h2>
+        <div class="space-y-4 text-gray-600 leading-relaxed">
+          <p>
+            In gemütlicher Runde wird das Frühstück, Mittagessen und der
+            Nachmittagskaffee gemeinsam eingenommen.
+          </p>
+          <p>
+            Wünsche, Unverträglichkeiten und Diäten berücksichtigen wir gerne —
+            sprechen Sie uns einfach an.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-4">
+          Für pflegende Angehörige
+        </p>
+        <h2 class="font-display text-3xl text-gray-900 leading-snug mb-6">
+          Verlässliche Entlastung. Ohne schlechtes Gewissen.
+        </h2>
+        <div class="space-y-4 text-gray-600 leading-relaxed">
+          <p>
+            Für die pflegenden Angehörigen bietet unser Angebot eine verlässliche
+            und hochwertige Entlastung — und sichert so neue Freiräume
+            für eigene Bedürfnisse und Erholung.
+          </p>
+          <p>
+            Überzeugen Sie sich selbst: Buchen Sie noch heute einen
+            <strong class="text-gray-800">kostenfreien Schnuppertag.</strong>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="bg-gray-50 py-20 px-6">
+    <!-- bg-gray-50 = sehr heller Grau-Hintergrund als sanfter Rhythmusbruch -->
+
+    <div class="max-w-6xl mx-auto">
+      <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-3 text-center">
+        Finanzierung
+      </p>
+      <h2 class="font-display text-3xl md:text-4xl text-gray-900 text-center mb-2">
+        Beratung — kostenlos, aber nie umsonst.
+      </h2>
+      <p class="text-center text-gray-400 italic text-sm mb-14">
+        Jede Pflegesituation ist anders. Wir beraten Sie individuell und unverbindlich.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Finanzierung 1 -->
+        <div class="bg-white rounded-lg p-8 border border-gray-100 card-hover">
+          <div class="w-8 h-1 bg-brand mb-6"></div>
+          <!-- w-8 = 2rem Breite | h-1 = 0.25rem Höhe — dünner roter Akzentbalken -->
+          <h3 class="font-semibold text-gray-900 mb-3">Zusätzliches Budget der Pflegeversicherung</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            Ab Pflegegrad 2 stellt die Pflegeversicherung ein eigenes monatliches
+            Budget für die Tagespflege zur Verfügung — ausschließlich für dieses
+            Angebot vorgesehen. Nicht genutzte Beträge verfallen am Monatsende.
+          </p>
+        </div>
+
+        <!-- Finanzierung 2 -->
+        <div class="bg-white rounded-lg p-8 border border-gray-100 card-hover">
+          <div class="w-8 h-1 bg-brand mb-6"></div>
+          <h3 class="font-semibold text-gray-900 mb-3">Finanzierung mit geringem Eigenanteil</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            Die Tagespflege wurde durch die letzten Pflegereformen spürbar aufgewertet.
+            Im Vergleich zu anderen Pflegeleistungen entstehen oft nur sehr geringe —
+            in vielen Fällen sogar gar keine — Eigenanteile.
+          </p>
+        </div>
+
+        <!-- Finanzierung 3 -->
+        <div class="bg-white rounded-lg p-8 border border-gray-100 card-hover">
+          <div class="w-8 h-1 bg-brand mb-6"></div>
+          <h3 class="font-semibold text-gray-900 mb-3">Individuelle Beratung — unverzichtbar</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            In einem persönlichen Gespräch klären wir gemeinsam Ihre individuellen
+            Bedürfnisse. Gerne bieten wir Ihnen einen unverbindlichen Probetagetag an.
+            Unsere Beratungen sind kostenlos — aber nie umsonst.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="max-w-6xl mx-auto px-6 py-20">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+
+      <div>
+        <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-3">
+          Starker Verbund
+        </p>
+        <h2 class="font-display text-3xl text-gray-900 leading-snug mb-6">
+          Ergänzende Leistungen aus einer Hand.
+        </h2>
+        <p class="text-gray-500 leading-relaxed mb-8">
+          Nutzen Sie ergänzend zu unserem Tagespflegeangebot weitere wertvolle
+          Leistungen — alles koordiniert von einem verlässlichen Partner.
+        </p>
+
+        <ul class="space-y-5">
+          <!-- ul = ungeordnete Liste | space-y-5 = 1.25rem vertikaler Abstand -->
+
+          <li class="flex gap-4">
+            <!-- flex + gap-4 = Punkt und Text nebeneinander mit Abstand -->
+            <span class="mt-1 w-2 h-2 rounded-full bg-brand flex-shrink-0"></span>
+            <!-- mt-1 = kleiner Abstand oben für visuelle Ausrichtung | flex-shrink-0 = Punkt schrumpft nicht -->
+            <div>
+              <strong class="text-gray-800 text-sm">Ambulante Pflege</strong>
+              <p class="text-gray-500 text-sm mt-1">
+                Grundpflegerische Tätigkeiten (Körperpflege, Hilfe beim An- und Ausziehen)
+                sowie medizinische Behandlungspflege nach ärztlicher Verordnung.
+              </p>
+            </div>
+          </li>
+
+          <li class="flex gap-4">
+            <span class="mt-1 w-2 h-2 rounded-full bg-brand flex-shrink-0"></span>
+            <div>
+              <strong class="text-gray-800 text-sm">Hauswirtschaftliche Leistungen</strong>
+              <p class="text-gray-500 text-sm mt-1">
+                Unterstützung bei der Haushaltsführung oder beim Einkaufen.
+              </p>
+            </div>
+          </li>
+
+          <li class="flex gap-4">
+            <span class="mt-1 w-2 h-2 rounded-full bg-brand flex-shrink-0"></span>
+            <div>
+              <strong class="text-gray-800 text-sm">„Essen auf Rädern"</strong>
+              <p class="text-gray-500 text-sm mt-1">
+                Mahlzeitenlieferung bis zu 4 km um Appenweier.
+              </p>
+            </div>
+          </li>
+
+          <li class="flex gap-4">
+            <span class="mt-1 w-2 h-2 rounded-full bg-brand flex-shrink-0"></span>
+            <div>
+              <strong class="text-gray-800 text-sm">Ambulante Wohngemeinschaft</strong>
+              <p class="text-gray-500 text-sm mt-1">
+                Für an Demenz erkrankte Senioren — familiäres Wohnen mit professioneller Betreuung.
+              </p>
+            </div>
+          </li>
+
+          <li class="flex gap-4">
+            <span class="mt-1 w-2 h-2 rounded-full bg-brand flex-shrink-0"></span>
+            <div>
+              <strong class="text-gray-800 text-sm">Kurzzeit- &amp; vollstationäre Pflege</strong>
+              <p class="text-gray-500 text-sm mt-1">
+                Im Pflegeheim St. Martin in Urloffen — wenn mehr Unterstützung gebraucht wird.
+              </p>
+            </div>
+          </li>
+
+          <li class="flex gap-4">
+            <span class="mt-1 w-2 h-2 rounded-full bg-brand flex-shrink-0"></span>
+            <div>
+              <strong class="text-gray-800 text-sm">Beratungsbesuch nach § 37,3 SGB XI</strong>
+              <p class="text-gray-500 text-sm mt-1">
+                Auf Wunsch kommen wir zu Ihnen nach Hause.
+              </p>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+
+      <!-- Geschäftsführer-Zitat -->
+      <div class="bg-gray-50 rounded-lg p-10">
+        <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-6">
+          Unser Versprechen
+        </p>
+        <blockquote class="font-display text-xl text-gray-800 leading-relaxed mb-8">
+          „Nichts ist so individuell wie der Mensch selbst. Entsprechend unterschiedlich
+          ist auch der jeweilige Unterstützungsbedarf im Alter und bei Pflegebedürftigkeit.
+          Genau deshalb braucht es einen verlässlichen Partner, der flexibel auf diese
+          Veränderungen eingeht und genau die Hilfe bietet, die in der jeweiligen
+          Situation gebraucht wird."
+        </blockquote>
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center text-gray-500 text-sm font-semibold">
+            <!-- w-10 h-10 = 2.5rem × 2.5rem Platzhalter für Profilfoto -->
+            TR
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-gray-800">Thomas Ritter</p>
+            <p class="text-xs text-gray-400">Geschäftsführer, Seniorendienste Appenweier &amp; Urloffen gGmbH</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section id="kontakt" class="bg-teal py-20 px-6">
+
+    <div class="max-w-6xl mx-auto">
+      <p class="text-xs font-semibold tracking-widest text-white/60 uppercase mb-3 text-center">
+        2 Tagespflegen in einem starken Leistungsverbund
+      </p>
+      <h2 class="font-display text-3xl md:text-4xl text-white text-center mb-14">
+        Direkt Kontakt aufnehmen.
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <!-- Standort 1 -->
+        <div class="bg-white rounded-lg p-10">
+          <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-2">
+            Tagespflege
+          </p>
+          <h3 class="font-display text-2xl text-gray-900 mb-1">St. Martin</h3>
+          <p class="text-sm text-gray-400 mb-6">Appenweier-Urloffen</p>
+
+          <address class="not-italic space-y-3 text-gray-600 text-sm">
+            <!-- address = semantisch korrekt für Kontaktdaten | not-italic = address ist standardmäßig kursiv -->
+            <p>Kapellengasse 1<br>77767 Appenweier-Urloffen</p>
+
+            <p>
+              <a href="tel:+497805915216" class="text-brand font-semibold text-base hover:text-red-800">
+                07805 / 9152-160
+              </a>
+            </p>
+
+            <p>
+              <a href="mailto:kontakt@TP-AppUrl.de" class="hover:text-brand">
+                kontakt@TP-AppUrl.de
+              </a>
+            </p>
+          </address>
+
+          <a href="mailto:kontakt@TP-AppUrl.de" class="mt-8 inline-block bg-brand text-white text-sm font-semibold px-5 py-3 rounded hover:bg-red-800 transition-colors">
+            <!-- inline-block = Block-Verhalten aber inline platziert | mt-8 = 2rem Abstand oben -->
+            Schnuppertag anfragen
+          </a>
+        </div>
+
+        <!-- Standort 2 -->
+        <div class="bg-white rounded-lg p-10">
+          <p class="text-xs font-semibold tracking-widest text-brand uppercase mb-2">
+            Tagespflege
+          </p>
+          <h3 class="font-display text-2xl text-gray-900 mb-1">St. Elisabeth</h3>
+          <p class="text-sm text-gray-400 mb-6">Oberkirch</p>
+
+          <address class="not-italic space-y-3 text-gray-600 text-sm">
+            <p>Nordring 9<br>77704 Oberkirch</p>
+
+            <p>
+              <a href="tel:+49780280361-40" class="text-brand font-semibold text-base hover:text-red-800">
+                07802 / 80361-40
+              </a>
+            </p>
+
+            <p>
+              <a href="mailto:kontakt@TP-Haus.de" class="hover:text-brand">
+                kontakt@TP-Haus.de
+              </a>
+            </p>
+          </address>
+
+          <a href="mailto:kontakt@TP-Haus.de" class="mt-8 inline-block bg-brand text-white text-sm font-semibold px-5 py-3 rounded hover:bg-red-800 transition-colors">
+            Schnuppertag anfragen
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <footer class="border-t border-gray-100 bg-white">
+    <!-- border-t = Linie oben -->
+
+    <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <!-- flex-col md:flex-row = mobil untereinander, ab md: nebeneinander -->
+
+      <!-- Social Icons -->
+      <div class="flex items-center gap-4">
+        <a href="#" aria-label="Instagram" class="text-gray-400 hover:text-brand transition-colors">
+          <!-- aria-label = Beschriftung für Screenreader | text-gray-400 = helles Grau -->
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <!-- currentColor = übernimmt die Textfarbe des Elternelements -->
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"></path>
+          </svg>
+        </a>
+        <a href="#" aria-label="Facebook" class="text-gray-400 hover:text-brand transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Kontakt -->
+      <div class="flex items-center gap-8 text-sm text-gray-500">
+        <a href="mailto:Info@SD-AppUrl.de" class="hover:text-brand">Info@SD-AppUrl.de</a>
+        <a href="tel:+4907805915201" class="hover:text-brand">07805 / 9152-0</a>
+      </div>
+    </div>
+
+    <!-- Unterste Zeile: Impressum + Copyright -->
+    <div class="border-t border-gray-50 max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-gray-400">
+      <!-- text-xs = 0.75rem | text-gray-400 = hellgrau -->
+      <div class="flex gap-6">
+        <a href="/impressum" class="hover:text-brand">Impressum</a>
+        <a href="/datenschutz" class="hover:text-brand">Datenschutz</a>
+      </div>
+      <p>© Seniorendienste Appenweier &amp; Urloffen gGmbH</p>
+    </div>
+  </footer>
     
 </body>
 </html>
