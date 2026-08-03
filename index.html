@@ -7,6 +7,15 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <style type="text/tailwindcss">
+            @theme{
+                --color-rot: #db2234;
+                --color-rot-dunkel: #b91c2c;
+                --color-blau: #07546e;
+                --color-blau-dunkel: #054257;
+            }
+    </style>
+    
     <title>Document</title>
 </head>
 <body>
@@ -77,7 +86,207 @@
 
     </section>
 
-    
+<section class="max-w-6xl mx-auto px-6 pt-20 pb-16">
+ 
+        <p class="text-xs font-semibold tracking-widest text-gray-500 uppercase mb-4">
+            Tagespflege Oberkirch
+        </p>
+ 
+        <h1 class="text-5xl md:text-6xl text-gray-900 leading-tight max-w-3xl mb-6">
+            Tagsüber gut versorgt —<br>
+            <span class="text-rot">abends wieder Zuhause.</span>
+        </h1>
+ 
+        <p class="text-lg text-gray-500 max-w-xl leading-relaxed mb-10">
+            Professionelle Pflege mit Herz. In der Tagespflege St. Elisabeth
+            in Oberkirch begleiten wir Ihre Angehörigen durch einen
+            abwechslungsreichen Tag — sicher, liebevoll und individuell.
+        </p>
+ 
+        <div class="flex flex-wrap gap-4">
+            <a href="#kontakt" class="bg-rot text-white text-sm font-semibold px-6 py-3 rounded hover:bg-rot-dunkel transition-colors">
+                Kostenfreien Schnuppertag buchen
+            </a>
+            <a href="#angebot" class="border border-gray-300 text-gray-700 text-sm font-semibold px-6 py-3 rounded hover:border-rot hover:text-rot transition-colors">
+                Unser Angebot ansehen
+            </a>
+        </div>
+ 
+    </section>
+ 
+ 
+    <!-- BILD-SEKTION — Text links, Bild rechts -->
+    <section class="max-w-6xl mx-auto px-6 pb-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+ 
+            <div>
+                <p class="text-xs font-semibold tracking-widest text-rot uppercase mb-3">
+                    Unsere Einrichtung
+                </p>
+                <h2 class="text-3xl text-gray-900 leading-snug mb-6">
+                    Ein Zuhause auf Zeit —<br>mitten in Oberkirch.
+                </h2>
+                <div class="space-y-4 text-gray-500 leading-relaxed">
+                    <p>
+                        Unsere Tagespflege St. Elisabeth bietet Senioren einen sicheren,
+                        liebevollen Rahmen für den Tag. Moderne Räumlichkeiten, regionale
+                        Küche und ein engagiertes Team erwarten Sie.
+                    </p>
+                    <p>
+                        Wir holen Sie morgens ab und bringen Sie abends wieder nach Hause —
+                        auch Rollstuhltransporte sind möglich.
+                    </p>
+                </div>
+            </div>
+ 
+            <div class="relative">
+                <div class="absolute left-0 top-0 bottom-0 w-1 bg-rot rounded"></div>
+                <img src="https://picsum.photos/seed/pflege/800/600"
+                     class="w-full rounded-lg object-cover h-72 pl-4"
+                     alt="Tagespflege St. Elisabeth Oberkirch">
+            </div>
+ 
+        </div>
+    </section>
+ 
+ 
+    <!-- TEAL-BLOCK — 3 Säulen -->
+    <section id="angebot" class="bg-blau py-20 px-6">
+ 
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl text-white text-center font-bold mb-2">
+                Unser Angebot auf einen Blick
+            </h2>
+            <p class="text-center text-white/70 italic text-sm mb-12">
+                Drei Säulen für Ihre Zufriedenheit
+            </p>
+ 
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+ 
+                <div class="bg-blau-dunkel rounded-lg p-8">
+                    <h3 class="text-white font-semibold text-lg mb-4 pb-4 border-b border-white/20">
+                        Sicherheit
+                    </h3>
+                    <p class="text-white/80 text-sm leading-relaxed">
+                        Liebevoll begleitete Rundum-Versorgung, wenn Hilfe zu Hause
+                        nicht mehr ausreicht. Unser Team ist immer für Sie da.
+                    </p>
+                </div>
+ 
+                <div class="bg-blau-dunkel rounded-lg p-8">
+                    <h3 class="text-white font-semibold text-lg mb-4 pb-4 border-b border-white/20">
+                        Kompetenz
+                    </h3>
+                    <p class="text-white/80 text-sm leading-relaxed">
+                        Aktivierende Pflege durch Fachpersonal als Rückgrat unserer
+                        individuellen Betreuung — orientiert an modernsten Standards.
+                    </p>
+                </div>
+ 
+                <div class="bg-blau-dunkel rounded-lg p-8">
+                    <h3 class="text-white font-semibold text-lg mb-4 pb-4 border-b border-white/20">
+                        Gemeinschaft
+                    </h3>
+                    <p class="text-white/80 text-sm leading-relaxed">
+                        Vertraute Atmosphäre, regionale Küche und vielfältige
+                        Aktivitäten in der Ortenau — jeden Tag ein besonderer Sinn.
+                    </p>
+                </div>
+ 
+            </div>
+        </div>
+    </section>
+ 
+ 
+    <!-- ZWEITES BILD — Bild links, Text rechts -->
+    <section class="max-w-6xl mx-auto px-6 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+ 
+            <div class="relative">
+                <div class="absolute right-0 top-0 bottom-0 w-1 bg-rot rounded"></div>
+                <img src="https://picsum.photos/seed/senioren/800/600"
+                     class="w-full rounded-lg object-cover h-72 pr-4"
+                     alt="Aktivitäten in der Tagespflege">
+            </div>
+ 
+            <div>
+                <p class="text-xs font-semibold tracking-widest text-rot uppercase mb-3">
+                    Ihr Alltag bei uns
+                </p>
+                <h2 class="text-3xl text-gray-900 leading-snug mb-6">
+                    Jeder Tag bekommt<br>einen besonderen Sinn.
+                </h2>
+                <div class="space-y-4 text-gray-500 leading-relaxed">
+                    <p>
+                        Singkreis, Spielrunden, jahreszeitbezogenes kreatives Gestalten,
+                        gemeinsames Backen sowie kulturelle und kirchliche Angebote —
+                        abwechslungsreich und sinnstiftend.
+                    </p>
+                    <p>
+                        Frühstück, Mittagessen und Nachmittagskaffee werden gemeinsam
+                        eingenommen. Wünsche und Diäten berücksichtigen wir gerne.
+                    </p>
+                </div>
+            </div>
+ 
+        </div>
+    </section>
+ 
+ 
+    <section class="px-6 py-16">
+        <div class="max-w-2xl mx-auto border border-gray-200 rounded-2xl px-12 py-10 relative">
+
+            <div class="text-center">
+                <h2 class="text-2xl font-bold text-gray-900 mb-3">
+                    Sie haben Fragen zu unseren Leistungen?
+                </h2>
+                <p class="text-500 text-sm mb-2">Melden Sie sich gerne unter der Nummer:</p>
+                <a href="tel:+497802803614" class="text-rot text-3xl font-bold block mb-2">
+                    07802 / 80361-40
+                </a>
+                <p class="text-gray-400 italic text-sm">Wir beraten Sie persönlich und unverbindlich.</p>
+            </div>
+
+            <img src="./img/SSt StElisabeth gGmbH.png"
+                class="absolute bottom-4 right-6 h-14"
+                alt="Logo">
+
+        </div>
+    </section>
+ 
+ 
+    <!-- FOOTER -->
+    <footer class="border-t border-gray-100 bg-white">
+        <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-6">
+ 
+            <div class="flex items-center gap-4">
+                <a href="#" aria-label="Instagram" class="text-gray-400 hover:text-rot transition-colors">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                    </svg>
+                </a>
+                <a href="#" aria-label="Facebook" class="text-gray-400 hover:text-rot transition-colors">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                    </svg>
+                </a>
+            </div>
+ 
+            <div class="flex items-center gap-8 text-sm text-gray-500">
+                <a href="mailto:kontakt@TP-Haus.de" class="hover:text-rot">kontakt@TP-Haus.de</a>
+                <a href="tel:+497802803614" class="hover:text-rot">07802 / 80361-40</a>
+            </div>
+        </div>
+ 
+        <div class="border-t border-gray-50 max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-gray-400">
+            <div class="flex gap-6">
+                <a href="/impressum" class="hover:text-rot">Impressum</a>
+                <a href="/datenschutz" class="hover:text-rot">Datenschutz</a>
+            </div>
+            <p>© Seniorendienste Appenweier & Urloffen gGmbH</p>
+        </div>
+    </footer>
+ 
     
     
 </body>
