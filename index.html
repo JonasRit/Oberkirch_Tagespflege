@@ -21,13 +21,13 @@
     <title>Document</title>
 </head>
 <body class="font-lato">
-    <header>
+    <header class="relative z-50">
         <nav class="flex items-center justify-between px-12 h-16">
             <a href="#" class="h-full">
                 <img src="./img/SSt StElisabeth gGmbH.png" class="h-full" alt="Logo">
             </a>
 
-            <div id="dropdown-menu" class=" absolute -top-full left-0 w-full flex flex-col gap-6 items-center py-2 text-lg lg:static lg:flex-row lg:justify-between">
+            <div id="dropdown-menu" class="hidden absolute top-16 left-0 w-full bg-white flex-col gap-6 items-center py-6 z-50 lg:static lg:flex lg:flex-row lg:justify-between lg:bg-transparent">
                 <ul class="flex flex-col gap-4 items-center py-2 text-lg lg:flex-row lg:gap-6 lg:ml-auto">
                     <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors">Startseite</li>
                     <li class="border-b-2 border-transparent pb-0.5 hover:border-[#db2234] transition-colors">Über uns</li>
@@ -41,7 +41,7 @@
         </nav>
     </header>
     
-    <section class="relative w-full overflow-hidden">
+    <section class="relative w-full overflow-hidden z-0">
   
         <div id="slider-track" class="flex transition-transform duration-500 ease-in-out">
             
