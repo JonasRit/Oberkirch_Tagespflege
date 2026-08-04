@@ -2,9 +2,15 @@ const toggleButton = document.getElementById('toggle-button');
 const dropdownMenu = document.getElementById('dropdown-menu');
 
 toggleButton.addEventListener('click', () => {
-  const isOpen = dropdownMenu.classList.contains('top-16');
-  dropdownMenu.classList.toggle('-top-full', isOpen);
-  dropdownMenu.classList.toggle('top-16', !isOpen);
+  const isOpen = !dropdownMenu.classList.contains('hidden');
+
+  if (isOpen) {
+    dropdownMenu.classList.add('hidden');
+    dropdownMenu.classList.remove('flex');
+  } else {
+    dropdownMenu.classList.remove('hidden');
+    dropdownMenu.classList.add('flex');
+  }
 });
 
 const track = document.getElementById('slider-track');
